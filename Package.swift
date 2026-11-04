@@ -14,7 +14,7 @@ let package = Package(
     ],
     dependencies: [
         .package(url: "https://github.com/admost/AMR-IOS-SDK.git", from: "1.5.85"),
-        .package(url: "https://github.com/myTargetSDK/mytarget-ios-spm.git", .exact("5.47.0"))
+        .package(url: "https://github.com/myTargetSDK/mytarget-ios-spm.git", .exact("5.48.0"))
     ],
     targets: [
         .target(
@@ -32,8 +32,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AMRAdapterMytargetLib",
-            url: "https://github.com/admost/AMR-IOS-ADAPTER-MYTARGET/releases/download/5.47.0/AMRAdapterMytarget.xcframework.zip",
-            checksum: "c422583c8b3b6a26076276d5744b0c93da1c3bb5c90176730ae588de522a7ecb"
+            url: "https://github.com/admost/AMR-IOS-ADAPTER-MYTARGET/releases/download/5.48.0/AMRAdapterMytarget.xcframework.zip",
+            checksum: "c421aca1f4b098997e3614ab6af5e77f9084cf04a0d92100cc86bb4e0b9d84fa"
         )
     ]
 )
