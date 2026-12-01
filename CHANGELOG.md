@@ -3,6 +3,10 @@
 Changelog for AMRAdapterMytarget. 
 myTargetSDK [changelog](https://target.my.com/help/partners/mob/ioshistory/en)
 
+## [5.49.0] - 2026-12-01
+### Updated
+- Official release for myTargetSDK 5.49.0
+
 ## [5.48.0] - 2026-11-04
 ### Updated
 - Official release for myTargetSDK 5.48.0
